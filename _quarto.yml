@@ -9,16 +9,6 @@ website:
     left:
       - href: index.qmd
         text: Home
-      # - text: Portfolio
-      #   menu:
-      #     - text: Education
-      #       href: education.qmd
-      #     - text: Work Experience
-      #       href: work.qmd
-      #     - text: Projects
-      #       href: projects.qmd
-      #     - text: Publications
-      #       href: publications.qmd
       - text: About
         href: about.qmd
     tools: 

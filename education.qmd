@@ -18,9 +18,15 @@ In Geodesy and Geomatics Engineering, I learned about the science and technology
 
 ***Shandong Foreign Trade Vocational College*** · Qingdao, China | `2026` | 10 days
 
+The Seminar on Innovative Development of the Marine Economy for Developing Countries in the Context of Digitalization was sponsored by the Ministry of Commerce of the People's Republic of China and organized by Shandong Foreign Trade Vocational College. This program is primarily designed for government officials, management personnel and researchers in the field of marine economy in developing countries. The training include topics such as introduction to China's national conditions, deep-sea exploration technology, marine big data systems, smart ocean and digital seaport, AI and ML application in marine environment forecasting, and marine industrial structure for marine digital economy. This seminar will combine lectures with on-site teaching, case studies, site visits, and discussion sessions.
+
+The host city, Qingdao, is a national modern marine city designated by the State Council and the leading city in the Northern Marine Economic Circle, serving as a core benchmark for China to develop into a strong maritime country and an important hub for international marine exchanges. In addition, the seminar also organized site visits and exchanges in Xiamen for participants. Xiamen, a benchmark city for integrated development of marine economy and digital technologies along the southeast coast, is a core node of this seminar for observation and study of marine technology innovation, cultivation of emerging high-tech industries and BRICS marine cooperation.
+
 ### Earth Observation Workshop
 
 ***The University of Sydney & Geoscience Australia*** · Sydney, Australia | `2026` | 5 days
+
+The Earth Observation (EO) Workshop aims to strengthen Indonesia's capability to generate, interpret and apply EO-derived marine and coastal products, while furthering collaboration between Geoscience Australia (GA) and Badan lnformasi Geospasial (BIG). The workshop contributes directly to the MRI pillars: Marine Resource Management, Partnership Strengthening, and Authoritative Geographic Data. The training that was conducted at the University of Sydney, Australia, was exploring the use of EO data using the PIKSEL platform, such as GeoMAD and coastline extraction applications.
 
 ### Drone Safety and Ethics Training
 
@@ -32,4 +38,4 @@ This training program covers the regulations, safety, and ethical considerations
 
 ***The University of Sydney & Geoscience Australia*** · One Tree Island, Australia | `2025` | 6 days
 
-This training was conducted at One Tree Island Research Station, Queensland, Australia. This training was an enriching educational initiative aimed at equipping scientists, managers, and policy makers with the essential skills required for effective coral reef and island monitoring. During this training, eight marine scientists from the University of Sydney shared their knowledge on preparing and deploying oceanographic instrumentation, conducting topobathymetric surveys and processing the respective acquired datasets.
+The Integrated Coastal Mapping Field Training Program was conducted at One Tree Island Research Station, Queensland, Australia. The training that received funding support from the Australian Department of Foreign Affairs and Trade's Marine Resource Initiative (MRI) was an enriching educational initiative aimed at equipping scientists, managers, and policy makers with the essential skills required for effective coral reef and island monitoring. During this training, eight marine scientists from the University of Sydney shared their knowledge on preparing and deploying oceanographic instrumentation, conducting topobathymetric surveys and processing the respective acquired datasets.

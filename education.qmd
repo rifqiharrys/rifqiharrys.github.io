@@ -12,7 +12,7 @@ In Geodesy and Geomatics Engineering, I learned about the science and technology
 
 **Thesis:**  Land Cover Change Monitoring Of ITB Jatinangor Campus Using UAV - Photogrammetry
 
-## Courses and Training
+## Short Courses and Training
 
 ### Seminar on Innovative Development of the Marine Economy for Developing Countries in the Context of Digitalization
 
@@ -39,3 +39,15 @@ This training program covers the regulations, safety, and ethical considerations
 ***The University of Sydney & Geoscience Australia*** · One Tree Island, Australia | `2025` | 6 days
 
 The Integrated Coastal Mapping Field Training Program was conducted at One Tree Island Research Station, Queensland, Australia. The training that received funding support from the Australian Department of Foreign Affairs and Trade's Marine Resource Initiative (MRI) was an enriching educational initiative aimed at equipping scientists, managers, and policy makers with the essential skills required for effective coral reef and island monitoring. During this training, eight marine scientists from the University of Sydney shared their knowledge on preparing and deploying oceanographic instrumentation, conducting topobathymetric surveys and processing the respective acquired datasets.
+
+### Introduction to ArcGIS for Maritime: Bathymetry
+
+***Esri Indonesia*** · Indonesia | `2021` | 3 days
+
+This training program was organized by Esri Indonesia, a company that provides geographic information system (GIS) software and solutions. In this training, I learned about how to use an extension of ArcGIS called ArcGIS Bathymetry. This extension is designed for bathymetric data management, analysis, and export multiresolution and multitemporal bathymetric data within a Bathymetric Information System (BIS).
+
+### Multibeam Echosounder Data Acquisition and Processing Training
+
+***Geotronix*** · Jakarta, Indonesia | `2018` | 5 days
+
+This training program was organised by Geotronix, a company that provide total solution for survey equipment, training, and support. In this training, I learned about how to acquire and process multibeam echosounder data using the R2Sonic echosounder paired with Eiva software package.
